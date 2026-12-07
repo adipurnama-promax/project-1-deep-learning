@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+static/images/normal/
+static/images/pneumonia/
+static/images/upload/
+static/normal/
+static/pneumonia/
+static/upload/
